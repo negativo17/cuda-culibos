@@ -8,7 +8,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')-devel
 Epoch:          1
-Version:        13.5.25
+Version:        13.5.76
 Release:        1%{?dist}
 Summary:        CUDA Culibos Math development library
 License:        CUDA Toolkit
@@ -40,6 +40,9 @@ install -p -m 0755 -D lib/libculibos.a %{buildroot}%{_libdir}/libculibos.a
 %{_libdir}/libculibos.a
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.76-1
+- Update to 13.5.76.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.25-1
 - Update to 13.5.25.
 
